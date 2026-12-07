@@ -84,15 +84,25 @@ The objective is to transform raw loan data into meaningful analytical findings 
 | Target Field      | `loan_status`                    |
 | Default Indicator | `1 = Default`, `0 = Non-Default` |
 
-## 💡 Key Business Insights
+## 📈 Key Business Findings
 
-- Credit Grade G recorded a **98.44% default rate**, with a relatively small sample of 64 applications.
-- The below-30K income segment showed a **47.20% default rate**.
-- Loans with interest rates of 16% and above showed a **63.32% default rate**.
-- Borrowers with loan-to-income ratios above 30% showed a **70.44% default rate**.
-- Applicants with a previously recorded default showed a **37.87% default rate**.
+| Risk Segment | Default Rate | Key Observation |
+|---|---:|---|
+| Loan Grade G | 98.44% | Highest observed default rate (64 applications; small sample) |
+| Income Below $30K | 47.20% | Higher observed default rate in the lower-income segment |
+| Interest Rate 16%+ | 63.32% | High default rate among high-interest loans |
+| Loan-to-Income Above 30% | 70.44% | Highest observed risk among loan-to-income segments |
+| Previous Default History (Y) | 37.87% | Elevated default risk in borrowers with past default history |
 
-These findings describe observed patterns in the dataset. They do not establish causation or predict future individual borrower outcomes.
+### Additional Portfolio Insights
+
+- **Renters:** 31.61% observed default rate
+- **Debt Consolidation:** 28.68% observed default rate
+- **Medical Loans:** 26.76% observed default rate
+- **Overall Portfolio Default Rate:** 21.87%
+
+*These findings describe observed patterns in the analyzed dataset. They do not establish causation or represent a predictive credit-risk model.*
+
 
 ## 📈 Power BI Dashboards
 
