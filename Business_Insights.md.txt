@@ -1,0 +1,59 @@
+# Credit Risk & Loan Portfolio Analysis — Business Insights
+
+## 1. Overall Portfolio
+- Total loan applications: 32,416
+- Defaulted loans: 7,089
+- Non-defaulted loans: 25,327
+- Overall default rate: 21.87%
+- Average loan amount: 9,593.85
+- Total loan amount: 310,994,100
+- Average interest rate: 11.01%
+
+## 2. Loan Grade Risk
+- Grade G has the highest default rate at 98.44%.
+- Grade A has the lowest default rate at 9.96%.
+- Default rates generally increase across the higher-risk grades in this dataset.
+
+## 3. Borrower Income
+- Borrowers with income below 30K have a 47.20% default rate.
+- Borrowers with income of 100K+ have an 8.94% default rate.
+
+## 4. Historical Default
+- Historical default Y group: 37.87% default rate.
+- Historical default N group: 18.43% default rate.
+
+## 5. Interest Rate Risk
+- Below 8%: 9.37% default rate.
+- 8%-12%: 16.84%.
+- 12%-16%: 31.29%.
+- 16%+: 63.32%.
+
+## 6. Loan-to-Income Risk
+- 0%-10%: 11.75% default rate.
+- 10%-20%: 15.13%.
+- 20%-30%: 22.02%.
+- Above 30%: 70.44%.
+
+## 7. Loan Purpose
+- Debt consolidation: 28.68% default rate.
+- Medical: 26.76%.
+- Home improvement: 26.15%.
+- Venture: 14.85%.
+
+## 8. Recommendations
+- Review higher-risk loan grades carefully.
+- Consider income and loan-to-income ratio during borrower risk assessment.
+- Include historical default information in risk reviews.
+- Monitor loans with higher interest rates and larger loan-to-income ratios.
+- Use segment-level default analysis to support risk monitoring and lending policy reviews.
+
+## 9. Important Limitations
+- These findings describe associations in the available dataset and do not establish causation.
+- Loan amount currency denomination is not specified by the dataset.
+- Missing employment length and interest-rate values were replaced with their respective medians during cleaning.
+- Duplicate records were removed during cleaning.
+- The analysis is descriptive and does not constitute a predictive credit-scoring model.
+- The top 10 records were selected by loan-to-income ratio, not by predicted default probability.
+
+## Conclusion
+SQL analysis identified meaningful differences in observed default rates across loan grades, income groups, historical default status, interest-rate groups, loan purposes, and loan-to-income segments. These findings can support further investigation and risk-monitoring decisions.
