@@ -146,3 +146,19 @@ Data Analyst
 ---
 
 ### Exploring data. Discovering patterns. Supporting smarter decisions.
+
+---
+
+## 📂 Project Files & Deliverables
+
+| Deliverable | File |
+|---|---|
+| Raw Dataset | [credit_risk_dataset.csv](credit_risk_dataset.csv) |
+| Excel Analysis | [Excel Workbook](Credit_Risk_Analysis_Workbook.xlsx) |
+| SQL Analysis | [SQL Project Summary](SQL_Project_Summary.md) |
+| Python Analysis | [Python Notebook](01_Credit_Risk_Python_Analysis.ipynb) |
+| Python Visualizations | [Visualization Notebook](06_Credit_Risk_Visualizations.ipynb) |
+| Python Insights | [Python Project Summary](Python_Project_Summary.md) |
+| Power BI Dashboard | [Download PBIX File](Credit_Risk_Loan_Portfolio_Analysis_PowerBI.pbix) |
+
+---
