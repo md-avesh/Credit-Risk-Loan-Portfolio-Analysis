@@ -202,7 +202,7 @@ Transform loan application data into meaningful portfolio insights, identify hig
 
 ### 👨‍💻 Author
 
-**Md Avesh | Aspiring Data Analyst**
+**Md Avesh | Data Analyst**
 
 [LinkedIn](https://linkedin.com/in/md-avesh-9bb519378/) · [GitHub](https://github.com/md-avesh) · mdavesh.analytics@gmail.com
 
