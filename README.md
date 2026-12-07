@@ -113,6 +113,8 @@ An executive dashboard featuring portfolio KPIs, loan default distribution, cred
 - Loan Portfolio by Purpose
 - Default Rate by Interest Rate
 
+![Executive Portfolio Overview](01_Executive_Portfolio_Overview.png)
+
 ### 02 | Credit Risk & Segmentation
 
 A borrower segmentation dashboard designed to explore observed default patterns across customer and loan characteristics.
@@ -125,6 +127,8 @@ A borrower segmentation dashboard designed to explore observed default patterns 
 - Historical Default vs Default Rate
 - Interest Rate Group vs Default Rate
 - Loan-to-Income Group vs Default Rate
+
+![Credit Risk & Segmentation](02_Credit_Risk_Segmentation.png)
 
 ## 🔄 Project Workflow
 
