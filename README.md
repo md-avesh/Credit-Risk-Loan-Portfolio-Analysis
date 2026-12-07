@@ -172,3 +172,39 @@ Data Analyst
 | Power BI Dashboard | [Download PBIX File](Credit_Risk_Loan_Portfolio_Analysis_PowerBI.pbix) |
 
 ---
+
+---
+
+## 🔄 End-to-End Analytics Workflow
+
+**1. Data Preparation — Excel & Power Query**
+- Data cleaning, formatting, and quality checks
+- Structured dataset preparation for analysis
+
+**2. Database Analysis — MySQL**
+- SQL queries for portfolio analysis
+- Risk segmentation and default-rate calculations
+- Business-focused data exploration
+
+**3. Exploratory Data Analysis — Python**
+- Data inspection and validation
+- Statistical summaries and visualizations
+- Risk patterns and business insight extraction
+
+**4. Business Intelligence — Power BI**
+- Interactive portfolio overview dashboard
+- Credit risk and customer segmentation dashboard
+- KPI-driven visual reporting
+
+### 🎯 Project Objective
+
+Transform loan application data into meaningful portfolio insights, identify high-risk borrower segments, and communicate findings through professional analytics and interactive dashboards.
+
+### 👨‍💻 Author
+
+**Md Avesh | Aspiring Data Analyst**
+
+[LinkedIn](https://linkedin.com/in/md-avesh-9bb519378/) · [GitHub](https://github.com/md-avesh) · mdavesh.analytics@gmail.com
+
+---
+
